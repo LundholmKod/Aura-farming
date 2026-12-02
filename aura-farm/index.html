@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURA / FARM</title>
+<link rel="stylesheet" href="style.css">
+<script src="game.js" defer></script>
+</head>
+<body>
+<main>
+<header><div class="brand">AURA<span>/</span>FARM</div><div class="record">REKORD <strong id="best">0</strong></div></header>
+<section class="arena" aria-label="Spelplan">
+<canvas id="game" width="960" height="490" aria-label="En löpare i en stad med neonskyltar"></canvas>
+<div class="stats"><div>AURA <strong id="score">0</strong></div><div>COMBO <strong id="combo">×1</strong></div></div>
+<button id="pause" class="pause" type="button" hidden aria-label="Pausa">Ⅱ</button>
+<div id="overlay" class="overlay">
+<div class="panel">
+<p class="tag">✦ NATTRUNDA ✦</p>
+<h1 id="title">AURA<br><em>FARM</em></h1>
+<p id="message">Samla aura. Hoppa över hinder och ducka under skyltar.</p>
+<button id="play" type="button">Starta rundan →</button>
+</div>
+</div>
+</section>
+<div class="controls"><button id="jump" type="button"><kbd>↑</kbd> Hoppa</button><button id="slide" type="button"><kbd>↓</kbd> Glid</button><span><kbd>P</kbd> Paus</span></div>
+</main>
+</body>
+</html>

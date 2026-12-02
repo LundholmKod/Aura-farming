@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #100e19; color: #f9f5ff; --lime: #d8ff40; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 30%, #302043, transparent 70%); }
+main { width: min(1040px, 95vw); padding-block: 22px; }
+header, .controls { display: flex; align-items: center; gap: 12px; justify-content: space-between; }
+header { margin-bottom: 12px; }
+.brand { font-size: clamp(20px, 4vw, 32px); font-weight: 1000; letter-spacing: -.07em; }
+.brand span, strong { color: var(--lime); }
+.record, .stats { font: bold 12px ui-monospace, monospace; letter-spacing: .08em; }
+.record strong, .stats strong { font-size: 18px; margin-left: .3em; }
+.arena { position: relative; overflow: hidden; isolation: isolate; border: 1px solid #6c5086; border-radius: 17px; background: #1c1230; box-shadow: 0 18px 70px #0008; }
+canvas { display: block; width: 100%; height: auto; }
+.stats { position: absolute; top: 12px; left: 12px; display: flex; gap: 7px; }
+.stats div, .pause { border: 1px solid #9f77b779; background: #140d22eb; border-radius: 7px; padding: 7px; }
+.pause { position: absolute; right: 12px; top: 12px; }
+.overlay { position: absolute; inset: 0; display: grid; place-items: center; background: #130c25a3; }
+[hidden] { display: none !important; }
+.panel { text-align: center; padding: 10px 14px; width: min(100%, 470px); }
+.tag { color: #ff88da; font: bold 12px ui-monospace, monospace; letter-spacing: .26em; }
+h1 { margin: 0; font-size: clamp(38px, 10vw, 102px); line-height: .8; font-weight: 1000; letter-spacing: -.095em; text-shadow: 4px 5px #592b87; }
+h1 em { color: var(--lime); }
+#message { margin: 15px auto 12px; font-size: clamp(12px, 2vw, 16px); }
+button { cursor: pointer; color: inherit; font: inherit; font-weight: 800; touch-action: manipulation; }
+button:focus-visible { outline: 3px solid #ff88da; outline-offset: 3px; }
+#play { color: #16101f; background: var(--lime); border: 0; border-radius: 7px; padding: 9px 16px; }
+.controls { justify-content: center; flex-wrap: wrap; margin-top: 13px; }
+.controls button, .controls span { padding: 8px 12px; background: #1d162b; border: 1px solid #674d7b; border-radius: 7px; }
+kbd { font: bold 15px ui-monospace, monospace; color: var(--lime); }
+@media (max-width: 570px) { canvas { min-height: 310px; object-fit: fill; } .tag { margin-top: 26px; } }
